@@ -6,6 +6,7 @@ description 'Allows players to deposit/withdraw money from their bank/job accoun
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
     'locales/*.lua',
@@ -33,3 +34,5 @@ files {
     'html/script.js',
     'html/style.css',
 }
+
+provide 'qb-banking'
